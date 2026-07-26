@@ -1,0 +1,28 @@
+# Core data science stack
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+
+# Machine learning
+scikit-learn>=1.5
+xgboost>=2.0
+
+# Bayesian hyperparameter optimization
+optuna>=3.6
+
+# Explainable AI
+shap>=0.45
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.22
+
+# Dashboard
+streamlit>=1.35
+
+# Persistence
+joblib>=1.4
+
+# Testing
+pytest>=8.0
